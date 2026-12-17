@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Trapped Client — Private 1.0 Release Candidate</title>
+  <meta name="description" content="Trapped Client is a personal, non-commercial Windows project with a native Rust client for Minecraft Java 1.8.9, PvP modules, and a customizable HUD.">
+  <link rel="icon" type="image/svg+xml" href="./assets/trapped.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preload" as="image" href="./assets/overworld.webp">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./index.html" aria-label="Trapped Client home">
+        <span class="mark"><img src="./assets/trapped.svg" width="25" height="25" alt=""></span>
+        <span>Trapped Client</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#client">The client</a>
+        <a href="#trailer">Trailer</a>
+        <a href="./privacy/index.html">Privacy</a>
+      </nav>
+      <a class="button button-outline header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <img class="hero-image" src="./assets/overworld.webp" alt="" width="1600" height="900" fetchpriority="high">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="status"><span aria-hidden="true"></span> 1.0 RC1 · Private testing</p>
+          <h1 id="title">Trapped <span>Client.</span></h1>
+          <p class="lead">A native Rust client for Minecraft: Java Edition 1.8.9, with PvP modules and a HUD you can make your own.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#client">Explore the client <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline" href="#trailer">Trailer</a>
+          </div>
+        </div>
+        <div class="hero-details">
+          <p>Windows x64 <span aria-hidden="true">/</span> Up to five invited users</p>
+          <p>Native engine screenshot</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="affiliation">
+      <p class="shell">Unofficial Minecraft client. Not approved by, endorsed by, or affiliated with Mojang or Microsoft.</p>
+    </div>
+
+    <section class="section shell" id="client" aria-labelledby="client-title">
+      <div class="section-intro">
+        <div>
+          <p class="overline">The client</p>
+          <h2 id="client-title">Inside the<br>1.8.9 client</h2>
+        </div>
+        <p>Trapped combines a standalone 1.8.9 engine written in Rust with a Windows launcher for game profiles, resource packs, and graphics settings.</p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <h3>Rendering &amp; performance</h3>
+          <p>Set render distance, frame limits, and graphics options for your hardware. Frame-time and stability measurements are part of private testing.</p>
+        </article>
+        <article class="feature">
+          <h3>PvP tools &amp; HUD</h3>
+          <p>Choose which modules to show, place and scale HUD elements, and save layouts as profiles. Server rules apply.</p>
+        </article>
+        <article class="feature">
+          <h3>Profiles &amp; cosmetics</h3>
+          <p>Switch between personal setups in Trapped Studio. Equip cosmetics in the wardrobe, with sharing through optional private Trapped Services.</p>
+        </article>
+      </div>
+
+      <div class="captures">
+        <figure>
+          <a class="capture-image" href="./assets/launcher.webp" aria-label="Open the full launcher screenshot">
+            <img src="./assets/launcher.webp" alt="Eclipse-themed Windows launcher showing a synthetic Analytics demo profile" width="1134" height="762" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>Windows launcher</span><span>Synthetic demo data · earlier build</span></figcaption>
+        </figure>
+        <figure>
+          <a class="capture-image" href="./assets/modules.webp" aria-label="Open the full in-game modules screenshot">
+            <img src="./assets/modules.webp" alt="Native 1.8.9 client with the Trapped modules menu open" width="1600" height="900" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>In-game module menu</span><span>Actual screenshot</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-trailer" id="trailer" aria-labelledby="trailer-title">
+      <div class="shell">
+        <div class="trailer">
+          <img class="trailer-poster" src="./assets/trailer-poster.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <div class="trailer-copy">
+            <h2 id="trailer-title">Gameplay trailer</h2>
+            <p>The trailer will appear here when it is ready.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact shell" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="overline">About the project</p>
+        <h2 id="contact-title">A small private project.</h2>
+        <p>Trapped Client is a personal, free, non-commercial project maintained by its creator. Access is by invitation, limited to five users. Online play requires a Microsoft account that owns Minecraft: Java Edition. Microsoft sign-in for this release awaits app approval.</p>
+      </div>
+      <div class="contact-panel">
+        <h3>Contact the maintainer</h3>
+        <p>Project questions, review requests, and privacy enquiries.</p>
+        <a class="contact-email" href="mailto:champoing.pro@gmail.com">champoing.pro@gmail.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="./index.html">
+        <span class="mark"><img src="./assets/trapped.svg" width="23" height="23" alt=""></span>
+        <span>Trapped Client</span>
+      </a>
+      <p>Independent project for Minecraft: Java Edition.</p>
+      <a href="./privacy/index.html">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy — Trapped Client</title>
+  <meta name="description" content="How the Trapped Client website, Windows launcher, native 1.8.9 client, and optional private services handle data.">
+  <link rel="icon" type="image/svg+xml" href="../assets/trapped.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html" aria-label="Trapped Client home">
+        <span class="mark"><img src="../assets/trapped.svg" width="25" height="25" alt=""></span>
+        <span>Trapped Client</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html#client">The client</a>
+        <a href="../index.html#trailer">Trailer</a>
+        <a href="./index.html" aria-current="page">Privacy</a>
+      </nav>
+      <a class="button button-outline header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="policy shell" id="main">
+    <a class="back" href="../index.html"><span aria-hidden="true">←</span> Back to Trapped Client</a>
+    <p class="overline">Trapped Client · 1.0 RC1</p>
+    <h1>Privacy policy</h1>
+    <p class="policy-lead">This policy covers the Trapped Client website, its Windows launcher and native 1.8.9 client, and the optional private Trapped Services. The project maintainer handles privacy requests.</p>
+
+    <section aria-labelledby="website-title">
+      <h2 id="website-title">This website</h2>
+      <p>The site uses no cookies, advertising, tracking scripts, or forms. It serves its fonts and images with the page. GitHub Pages logs visitors’ IP addresses for security. If you email the project, the maintainer uses your address and what you send to respond. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+    </section>
+
+    <section aria-labelledby="account-title">
+      <h2 id="account-title">Microsoft sign-in and game servers</h2>
+      <p>The launcher opens Microsoft’s sign-in page in your browser when you connect an account. Microsoft, Xbox, and Minecraft services handle authentication, Java Edition ownership, and retrieval of your Minecraft profile. Trapped Client never asks for your Microsoft password. Remembered credentials are stored in Windows Credential Manager. For an authenticated launch, the launcher provides the signed native client with the game session through a private input pipe. Trapped Services does not receive your Microsoft or Minecraft access token. <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a></p>
+      <p>Game servers you choose to join receive the information needed for multiplayer, such as your network address, player identity, and gameplay traffic. Each server runs under its operator’s policies.</p>
+    </section>
+
+    <section aria-labelledby="local-title">
+      <h2 id="local-title">Files and diagnostics on your PC</h2>
+      <p>Settings, game profiles, resource packs, and diagnostic files stay on your PC unless you export or share them. Native session measurement is off by default. You can turn it on for local play-time history or export a diagnostic report to share yourself. Hypixel lookups and the in-game Analytics overlay are disabled in this release. The launcher’s demo data is synthetic.</p>
+      <p>The launcher can contact official download providers for game resources and Java, or your configured distribution channel for signed Trapped updates. The local PvP test can run without Trapped Services.</p>
+    </section>
+
+    <section aria-labelledby="services-title">
+      <h2 id="services-title">Optional private Trapped Services</h2>
+      <p>If you join the private service, it stores a Trapped identity and handle, and an operator-linked Minecraft UUID where used. It also stores the data needed for features you use, such as friends and blocks, presence preferences, private messages and attachments, cosmetics, and shared module profiles or HUD layouts. In-game sharing is optional. The private service is being prepared for deployment. It uses HTTPS and is limited to five invited users, including the operator.</p>
+      <p>Messages expire after 30 days in the live service. The sender can delete a message before it expires. Session summary sharing has its own consent control. Revoking that consent erases your stored summaries from the active service. The maintainer can export backups for recovery, and a backup may retain data that has already expired or been deleted from the active service.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="privacy-contact-title">
+      <h2 id="privacy-contact-title">Your choices and contact</h2>
+      <p>You can sign out of Microsoft in the launcher, leave Trapped Services, control presence, and turn off local session measurement. To ask about the data held by the project or request access, correction, or deletion, email the maintainer. Keep passwords, device codes, and access tokens out of your message.</p>
+      <a class="contact-email" href="mailto:champoing.pro@gmail.com">champoing.pro@gmail.com <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="../index.html">
+        <span class="mark"><img src="../assets/trapped.svg" width="23" height="23" alt=""></span>
+        <span>Trapped Client</span>
+      </a>
+      <p>Unofficial Minecraft client. Not approved by or affiliated with Mojang or Microsoft.</p>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
